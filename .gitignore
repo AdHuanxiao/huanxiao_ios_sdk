@@ -1,0 +1,5 @@
+Example/Pods/
+**/xcuserdata/
+**/*.xcuserstate
+.DS_Store
+

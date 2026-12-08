@@ -19,6 +19,8 @@ Pod::Spec.new do |spec|
   spec.subspec 'Core' do |ss|
     ss.ios.deployment_target = '13.0'
     ss.vendored_frameworks = 'HuanxiaoSDK/HuanxiaoAds.xcframework'
+    ss.frameworks = 'Foundation', 'UIKit', 'AVFoundation', 'AVKit', 'CoreGraphics', 'CoreLocation', 'CoreMotion', 'CoreTelephony', 'QuartzCore', 'StoreKit', 'SystemConfiguration', 'WebKit', 'AdSupport', 'Security'
+    ss.weak_frameworks = 'AppTrackingTransparency', 'Network'
   end
   
 
