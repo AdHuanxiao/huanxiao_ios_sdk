@@ -252,7 +252,7 @@ NS_ASSUME_NONNULL_BEGIN
  * @param logLevel 日志级别
  *
  * @discussion
- * 仅在 DEBUG 模式下有效，Release 版本不会输出任何日志。
+ * 日志级别在 Debug 和 Release 中均有效。非 ERROR 日志还受 testMode 控制；ERROR 日志不受日志级别或 testMode 限制。
  *
  * @see HXAdsLogLevel
  */

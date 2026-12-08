@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name             = 'HuanxiaoSDK'
-  spec.version          = '1.6.2'
+  spec.version          = '1.6.261207'
   spec.summary          = 'HuanxiaoSDK for iOS'
   spec.description      = <<-DESC
                           HuanxiaoSDK
@@ -12,10 +12,6 @@ Pod::Spec.new do |spec|
   
   spec.ios.deployment_target = '13.0'
   spec.static_framework = true
-  
-  spec.resources = [
-    'HuanxiaoSDK/Resources/HXAdsImages.bundle'
-  ]
 
   spec.default_subspecs = 'Core'
   

@@ -56,9 +56,9 @@ NS_ASSUME_NONNULL_BEGIN
  * @brief 日志级别
  *
  * @discussion
- * 控制日志输出的详细程度。仅在 DEBUG 模式下有效。
+ * 控制日志输出的详细程度，在 Debug 和 Release 中均有效。非 ERROR 日志还受 testMode 控制；ERROR 日志始终输出。
  *
- * @default HXAdsLogLevelWarning
+ * @default HXAdsLogLevelInfo
  *
  * @see HXAdsLogLevel
  */

@@ -17,7 +17,7 @@ NS_ASSUME_NONNULL_BEGIN
  * @brief SDK 版本号
  * @discussion 格式: 主版本.次版本.修订版本
  */
-static NSString * const HXAdsSDKVersion = @"1.6.2";
+FOUNDATION_EXPORT NSString * const HXAdsSDKVersion;
 
 /**
  * @brief SDK 错误域
@@ -251,11 +251,11 @@ typedef NS_ENUM(NSInteger, HXAdType) {
  * @brief 日志级别
  *
  * @discussion
- * 控制 SDK 日志输出的详细程度。仅在 DEBUG 模式下有效。
+ * 控制 SDK 日志输出的详细程度，在 Debug 和 Release 中均有效。非 ERROR 日志还受 testMode 控制；ERROR 日志不受此级别限制。
  */
 typedef NS_ENUM(NSInteger, HXAdsLogLevel) {
     
-    /// 不输出日志
+    /// 关闭非 ERROR 日志；ERROR 日志仍会输出
     HXAdsLogLevelNone = 0,
     
     /// 仅输出错误日志
